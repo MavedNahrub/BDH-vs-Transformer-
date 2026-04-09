@@ -1,0 +1,155 @@
+{
+  "categories": {
+    "currency": {
+      "color": "#FFD700",
+      "icon": "💰",
+      "sentences": {
+        "en": [
+          "The dollar rose sharply against other currencies today",
+          "She exchanged her euros for local money at the bank",
+          "The Japanese yen weakened to a new low this quarter",
+          "Bitcoin and other cryptocurrencies surged in value overnight",
+          "The British pound fell after the economic announcement",
+          "India's rupee gained strength in the foreign exchange market",
+          "The Swiss franc is considered a safe haven currency",
+          "Chinese yuan internationalization continues to accelerate globally",
+          "The Australian dollar dropped below parity with the greenback",
+          "South Korean won trading volume increased significantly today",
+          "The central bank intervened to stabilize the local currency",
+          "Gold prices moved inversely to the strength of the dollar",
+          "The euro zone faces challenges from divergent monetary policies",
+          "Cryptocurrency exchanges reported record trading volumes this week",
+          "The Canadian dollar strengthened on rising oil prices",
+          "Thai baht appreciated against most major currencies recently",
+          "Currency traders watched the Federal Reserve announcement closely",
+          "The Mexican peso recovered from its earlier losses today",
+          "Digital currencies may reshape the global financial system entirely",
+          "The Russian ruble fell sharply due to new sanctions imposed"
+        ],
+        "fr": [
+          "Le dollar a fortement augmenté sur les marchés mondiaux",
+          "Elle a échangé ses euros contre de la monnaie locale",
+          "Le yen japonais a faibli à un nouveau plus bas",
+          "La livre sterling a chuté après l'annonce économique",
+          "La roupie indienne a gagné en force sur le marché"
+        ],
+        "de": [
+          "Der Dollar stieg stark an den globalen Märkten",
+          "Sie tauschte ihre Euros gegen lokale Währung ein",
+          "Der japanische Yen schwächte sich auf ein neues Tief ab",
+          "Das britische Pfund fiel nach der Wirtschaftsankündigung",
+          "Die indische Rupie gewann an Stärke auf dem Devisenmarkt"
+        ]
+      }
+    },
+    "country": {
+      "color": "#4CAF50",
+      "icon": "🌍",
+      "sentences": {
+        "en": [
+          "France has a rich history of art and revolution",
+          "India celebrates its independence day on August fifteenth",
+          "Japan is known for its advanced technology and culture",
+          "Germany leads the European Union in economic output",
+          "Brazil hosted the World Cup and Olympic Games recently",
+          "Australia is both a continent and a country on its own",
+          "Canada stretches from the Atlantic to the Pacific Ocean",
+          "China has the largest population in the world today",
+          "Russia spans across eleven different time zones impressively",
+          "The United Kingdom voted to leave the European Union",
+          "Mexico shares a long border with the United States",
+          "South Korea has become a global leader in technology",
+          "Italy is famous for its cuisine and ancient history",
+          "Egypt is home to the ancient pyramids of Giza",
+          "Nigeria is the most populous country in all of Africa",
+          "Argentina is known for tango dancing and beef exports",
+          "Thailand attracts millions of tourists every single year",
+          "Sweden has one of the highest standards of living",
+          "Kenya is famous for its wildlife and safari tourism",
+          "Switzerland maintains its tradition of political neutrality"
+        ],
+        "fr": [
+          "La France a une riche histoire d'art et de révolution",
+          "Le Japon est connu pour sa technologie avancée",
+          "L'Allemagne dirige l'Union européenne en production économique",
+          "Le Brésil a accueilli la Coupe du monde récemment",
+          "L'Inde célèbre son jour d'indépendance le quinze août"
+        ],
+        "de": [
+          "Frankreich hat eine reiche Geschichte der Kunst und Revolution",
+          "Japan ist bekannt für seine fortschrittliche Technologie",
+          "Deutschland führt die Europäische Union in der Wirtschaftsleistung",
+          "Brasilien hat kürzlich die Weltmeisterschaft ausgerichtet",
+          "Indien feiert seinen Unabhängigkeitstag am fünfzehnten August"
+        ]
+      }
+    },
+    "nature": {
+      "color": "#2196F3",
+      "icon": "🌿",
+      "sentences": {
+        "en": [
+          "The river flows gently through the green valley below",
+          "Birds sing their morning songs as the sun rises",
+          "The ancient oak tree stood tall for many centuries",
+          "Waves crashed against the rocky shoreline during the storm",
+          "Snow covered the mountain peaks in a white blanket",
+          "The forest was alive with the sounds of wildlife",
+          "Flowers bloomed in the meadow after the spring rain",
+          "The desert stretched endlessly under the burning hot sun",
+          "A gentle breeze rustled the leaves of the willow",
+          "The lake reflected the colors of the autumn foliage",
+          "Lightning illuminated the dark sky during the thunderstorm",
+          "The coral reef teemed with colorful marine life below",
+          "Butterflies migrated thousands of miles across the continent",
+          "The volcano erupted sending ash high into the atmosphere",
+          "Raindrops pattered softly on the roof through the night",
+          "The glacier had been retreating for decades due to warmth",
+          "Dolphins leaped joyfully through the crystal clear water",
+          "The canyon was carved by millions of years of erosion",
+          "Fireflies lit up the summer evening with their glow",
+          "The waterfall cascaded over the cliff into the pool"
+        ]
+      }
+    },
+    "neutral": {
+      "color": "#9E9E9E",
+      "icon": "📄",
+      "sentences": {
+        "en": [
+          "The calculation was performed using the standard method",
+          "They walked to the store to buy some supplies today",
+          "The meeting was scheduled for three o'clock in the afternoon",
+          "She placed the book back on the shelf carefully",
+          "The temperature was measured at regular intervals throughout",
+          "He typed the report on his computer at work",
+          "The instructions were printed on the back of the box",
+          "They discussed the plan during the lunch break today",
+          "The file was saved in the correct folder location",
+          "She checked the list twice before leaving the house",
+          "The table had four legs and a wooden surface top",
+          "He opened the door and stepped into the room quietly",
+          "The clock on the wall showed half past eleven exactly",
+          "They arranged the chairs in a neat row carefully",
+          "The phone rang twice before anyone could answer it",
+          "She used a pen to write a quick note down",
+          "The window was open to let in some fresh air",
+          "He folded the paper into a small square shape",
+          "The car was parked in the usual spot outside",
+          "They counted the items before packing the shipment"
+        ]
+      }
+    }
+  },
+  "methodology": {
+    "sentences_per_category": 20,
+    "languages_tested": ["en", "fr", "de"],
+    "monosemantic_threshold": {
+      "selectivity_min": 2.0,
+      "consistency_min_pct": 50
+    },
+    "selectivity_formula": "mean_activation_for_category / mean_activation_across_all_categories",
+    "consistency_formula": "pct_of_same_category_sentences_activating_synapse_above_threshold",
+    "activation_threshold": "mean + 1*std of all activations for that synapse"
+  }
+}

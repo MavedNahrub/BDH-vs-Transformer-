@@ -1,0 +1,6 @@
+torch>=2.0
+numpy
+gradio>=4.0
+plotly
+matplotlib
+requests
